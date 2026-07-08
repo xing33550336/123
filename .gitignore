@@ -1,0 +1,20 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.streamlit/secrets.toml
+
+# 临时文件
+st_out.txt
+st_err.txt
+*.log
+
+# 系统 / 桌面个人文件（此仓库位于桌面目录，忽略非项目文件）
+desktop.ini
+*.lnk
+*.url
+*.dat
+*.docx
+~$*
+report.docx
